@@ -1,0 +1,2 @@
+elements = <p> texto dentro de um elemento normal </p> ## elemento que suporta um conteúdo dentro dele, até mesmo outros
+void elements = <img /> ## elemento que não suporta outros elementos dentro dele
